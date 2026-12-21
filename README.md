@@ -4,6 +4,12 @@
 ![Python 3](https://img.shields.io/badge/Python-3-blue.svg)
 ![API key not required](https://img.shields.io/badge/API%20key-not%20required-green.svg)
 
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/mrsaepudin40/vault-of-tides/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/mrsaepudin40/vault-of-tides/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+
+Entered in [Make the best escape room game](https://make.fun/bounty/best-escape-room-game-20261221-1600) on make.fun.
+
 A complete escape room in one flooded lighthouse observatory, drawn on a
 single canvas frame in brass and teal. The tide is rising through the
 floorboards and three locks stand between you and the stairs:
