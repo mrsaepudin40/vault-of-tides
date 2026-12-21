@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vault of Tides: escape room game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #04141c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: Georgia, "Times New Roman", serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #0a2a36;
+           border: 3px solid #8a6a2f; border-radius: 18px; box-sizing: border-box;
+           box-shadow: 0 18px 50px rgba(0,0,0,.65); cursor: pointer; outline: none; }
+  canvas:focus-visible { border-color: #f2c14e; box-shadow: 0 0 0 4px rgba(242,193,78,.45); }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="480" tabindex="0"
+    aria-label="The Vault of Tides escape room. Click objects to inspect them. Press H for a hint, Escape to close a panel."></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
